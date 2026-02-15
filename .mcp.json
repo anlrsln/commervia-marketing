@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "google-calendar": {
+      "command": "/Users/aarslan/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/Users/aarslan/commervia/commervia-claude/.claude/mcp-servers/google-calendar",
+        "run",
+        "calendar_mcp.py"
+      ]
+    }
+  }
+}

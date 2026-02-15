@@ -1,0 +1,11 @@
+{
+  "enableAllProjectMcpServers": true,
+  "enabledPlugins": {
+    "marketing-skills@marketingskills": true
+  },
+  "permissions": {
+    "allow": [
+      "mcp__google-calendar__create_event"
+    ]
+  }
+}
